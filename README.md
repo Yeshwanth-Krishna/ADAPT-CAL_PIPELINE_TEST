@@ -21,7 +21,6 @@ Sai Nikhil K G
 
 Shamanth S
 
-Lokesh P S
 
 Target Hardware
 Microcontroller: ESP32-S3 (Strict 512KB SRAM constraint)
